@@ -1,16 +1,106 @@
-# React + Vite
+# Registration Form | React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, modern, and responsive Registration Form built using **React.js, JavaScript, HTML, and CSS**. This project focuses on creating a user-friendly interface with essential registration fields and a simple design.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- First Name and Last Name fields
+- Email Address field
+- Password field
+- Phone Number field
+- Form input validation using HTML attributes
+- Responsive user interface
+- Modern CSS styling
+- Separate and reusable React components
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React.js** – Building user interfaces
+- **JavaScript (ES6+)** – Application logic
+- **HTML5** – Form structure
+- **CSS3** – Styling and responsive design
+- **Vite** – Development and build tool
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+Registration_Form/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   ├── Registration_Form.jsx
+│   │   └── registrationForm.modules.css
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+## ⚙️ Installation and Setup
+
+Follow these steps to run the project locally.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/Sanidhya-07/React_Projects.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd React_Projects/Registration_Form
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open in browser**
+
+Visit the local URL provided by Vite, usually:
+
+```text
+http://localhost:5173/
+```
+
+## 📸 Screenshots
+
+Add your project screenshots here.
+
+## 🎯 Learning Outcomes
+
+- Understanding React functional components
+- Working with JSX
+- Importing and exporting components
+- Separating CSS from JSX
+- Understanding HTML form elements
+- Applying CSS Flexbox and responsive design
+- Organizing a React project structure
+
+## 👨‍💻 Author
+
+**Sanidhya Naik**
+
+- GitHub: [Sanidhya-07](https://github.com/Sanidhya-07)
+
+---
+
+⭐ If you like this project, consider giving it a star!
